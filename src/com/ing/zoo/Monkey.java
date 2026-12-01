@@ -1,20 +1,16 @@
-package com.ing.zoo; 
+package com.ing.zoo;
 
-public abstract class Animal {
+public class Monkey extends Animal implements Herbivore {
+    public String eatText;
 
-    public String name;
-    public String helloText;
-
-    public Animal(String name){
-        this.name = name;
+    public Monkey(String name){
+        super(name);
+        helloText = "swings";
     }
 
-    public void sayHello(){
-        System.out.println(name + ": " + helloText);
-    }
-
-    protected void say(String text) {
-        System.out.println(name + ": " + text);
+    @Override
+    public void eatLeaves(){
+       say("nomnonom some tasty leaves in the tree");
     }
 
 }
