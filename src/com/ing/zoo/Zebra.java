@@ -2,25 +2,18 @@ package com.ing.zoo;
 
 import java.util.Random;
 
-public class Zebra {
-    public String name;
-    public String helloText;
+public class Zebra extends Animal implements Herbivore {
     public String eatText;
     public String trick;
 
-    public Zebra()
-    {
-    }
-
-    public void sayHello()
-    {
+    public Zebra(String name) {
+        super(name);
         helloText = "zebra zebra";
-        System.out.println(helloText);
     }
 
+    @Override
     public void eatLeaves()
     {
-        eatText = "munch munch zank yee bra";
-        System.out.println(eatText);
+        say("munch munch zank yee bra");
     }
 }

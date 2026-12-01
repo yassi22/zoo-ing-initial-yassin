@@ -1,23 +1,17 @@
 package com.ing.zoo;
 
-public class Hippo {
-    public String name;
-    public String helloText;
+public class Hippo extends Animal implements Herbivore {
+
     public String eatText;
 
-    public Hippo()
-    {
-    }
-
-    public void sayHello()
-    {
+    public Hippo(String name) {
+        super(name);
         helloText = "splash";
-        System.out.println(helloText);
     }
 
+    @Override
     public void eatLeaves()
     {
-        eatText = "munch munch lovely";
-        System.out.println(eatText);
+        say("munch munch lovely");
     }
 }

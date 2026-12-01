@@ -2,34 +2,28 @@ package com.ing.zoo;
 
 import java.util.Random;
 
-public class Pig {
-    public String name;
-    public String helloText;
-    public String eatText;
+public class Pig extends Animal implements Carnivore, Herbivore, Trick {
     public String trick;
 
-    public Pig()
+    public Pig(String name)
     {
-    }
-
-    public void sayHello()
-    {
+        super(name);
         helloText = "splash";
-        System.out.println(helloText);
     }
 
+    @Override
     public void eatLeaves()
     {
-        eatText = "munch munch oink";
-        System.out.println(eatText);
+        say("munch munch oink");
     }
 
+    @Override
     public void eatMeat()
     {
-        eatText = "nomnomnom oink thx";
-        System.out.println(eatText);
+        say("nomnomnom oink thx");
     }
 
+    @Override
     public void performTrick()
     {
         Random random = new Random();
